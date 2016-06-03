@@ -1,0 +1,1 @@
+aplicativo móvil orientado a la publicación y búsqueda de: casas, habitaciones, departamentos utilizando realidad aumentada el cual esta dirigido a todas aquellas persona que buscan donde vivir y también a las personas que tiene la necesidad de alquilar su bien.
